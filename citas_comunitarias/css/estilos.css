@@ -1,0 +1,93 @@
+body.fondo {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedor {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 380px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.contenedor h1 {
+    margin-bottom: 15px;
+    color: #1e3c72;
+}
+
+.descripcion {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.botones {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 20px;
+    background: #1e3c72;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #16305a;
+}
+
+.btn-secundario {
+    background: #2a5298;
+}
+
+.card {
+    background: white;
+    width: 360px;
+    margin: auto;
+    margin-top: 80px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 10px;
+    width: 95%;
+    padding: 12px;
+    background: #1e3c72;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16305a;
+}
+
+a {
+    color: #2a5298;
+    text-decoration: none;
+}
